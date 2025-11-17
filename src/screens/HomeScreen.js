@@ -7,7 +7,8 @@ import {
   heightPercentageToDP as hp,
 } from "react-native-responsive-screen";
 import Categories from "../components/categories";
-import FoodItems from "../components/recipes";
+//import FoodItems from "../components/recipes";
+import Recipe from "../components/recipes";
 
 export default function HomeScreen() {
   const [activeCategory, setActiveCategory] = useState("Chicken");
@@ -105,6 +106,10 @@ export default function HomeScreen() {
       alternateDrink: null,
       recipeCategory: "Beef",
       recipeOrigin: "British",
+      prepTime: "45 minutes",
+      servings: "4 servings",
+      calories: "520 kcal",
+      difficulty: "Medium",
       cookingDescription: "Preheat the oven to 150C/300F/Gas 2. Toss the beef and flour together in a bowl with some salt and black pepper...",
       recipeTags: "Meat,Pie",
       ingredients: [
@@ -182,6 +187,10 @@ export default function HomeScreen() {
       recipeId: "beef_02",
       alternateDrink: null,
       recipeCategory: "Beef",
+      prepTime: "30 minutes",
+      servings: "3 servings",
+      calories: "1000 kcal",
+      difficulty: "Easy",
       recipeOrigin: "Vietnamese",
       cookingDescription: "In a medium bowl, toss cucumber with vinegar, salt, and sugar; set aside to pickle...",
       recipeTags: "Rice,Bowl",
@@ -237,6 +246,10 @@ export default function HomeScreen() {
       recipeImage: "https://images.unsplash.com/photo-1622003184404-bc0c66144534?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "beef_03",
       alternateDrink: null,
+      prepTime: "60 minutes",
+      servings: "1 servings",
+      calories: "750 kcal",
+      difficulty: "Hard",
       recipeCategory: "Beef",
       recipeOrigin: "American",
       cookingDescription: "Preheat oven to 160°C/325°F. Rub brisket with salt, pepper, garlic powder, and onion powder...",
@@ -303,6 +316,10 @@ export default function HomeScreen() {
       recipeId: "beef_04",
       alternateDrink: null,
       recipeCategory: "Beef",
+      prepTime: "40 minutes",
+      servings: "4 servings",
+      calories: "20 kcal",
+      difficulty: "Easy",
       recipeOrigin: "French",
       cookingDescription: "Preheat the oven to 150°C. Heat oil in a large casserole, brown the beef, and set aside. In the same pot, sauté onions...",
       recipeTags: "Stew,Meat",
@@ -367,6 +384,10 @@ export default function HomeScreen() {
       recipeImage: "https://images.unsplash.com/photo-1726677730666-fdc08a8da464?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "beef_05",
       alternateDrink: null,
+      prepTime: "55 minutes",
+      servings: "3 servings",
+      calories: "300 kcal",
+      difficulty: "Meduim",
       recipeCategory: "Beef",
       recipeOrigin: "Russian",
       cookingDescription: "Heat butter in a pan, cook the beef strips until browned. Add onions, garlic, and mushrooms, sautéing until soft...",
@@ -424,6 +445,10 @@ export default function HomeScreen() {
       recipeImage: "https://images.unsplash.com/photo-1619221882161-95135fca04e4?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "beef_06",
       alternateDrink: null,
+      prepTime: "25 minutes",
+      servings: "3 servings",
+      calories: "1000 kcal",
+      difficulty: "Hard",
       recipeCategory: "Beef",
       recipeOrigin: "Mexican",
       cookingDescription: "In a skillet, cook the beef until browned. Add onions, garlic, cumin, and chili powder, cooking for 5 minutes...",
@@ -481,6 +506,10 @@ export default function HomeScreen() {
       recipeName: "Chicken Curry",
       recipeImage: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_01",
+      prepTime: "30 minutes",
+      servings: "3 servings",
+      calories: "1000 kcal",
+      difficulty: "Easy",
       recipeCategory: "Chicken",
       recipeOrigin: "Indian",
       cookingDescription: "Cook chicken with spices, tomatoes, and onions until tender.",
@@ -514,7 +543,10 @@ export default function HomeScreen() {
       recipeInstructions:"To make Chicken Alfredo, season 2 boneless, skinless chicken breasts with salt and pepper, then cook in a large skillet with 2 tablespoons of olive oil over medium heat until golden and cooked through, about 6-7 minutes per side. Remove the chicken, slice it, and set aside. In the same pan, melt 2 tablespoons of butter, add 3 minced garlic cloves, and sauté for 1 minute. Stir in 1 cup of heavy cream and bring to a simmer, then add 1 cup of grated Parmesan cheese, stirring until the sauce is smooth and thickened. Cook 300g of fettuccine pasta according to package instructions, drain, and toss it with the Alfredo sauce. Add the sliced chicken on top and garnish with parsley before serving.",
       category:'Chicken',
       recipeName: "Chicken Alfredo",
-
+      prepTime: "30 minutes",
+      servings: "3 servings",
+      calories: "1000 kcal",
+      difficulty: "Easy",
       recipeImage: "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_02",
       recipeCategory: "Chicken",
@@ -545,6 +577,10 @@ export default function HomeScreen() {
       recipeImage: "https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_03",
       recipeCategory: "Chicken",
+            prepTime: "30 minutes",
+      servings: "3 servings",
+      calories: "1000 kcal",
+      difficulty: "Easy",
       recipeOrigin: "Italian",
       cookingDescription: "Bread and fry chicken cutlets, then top with marinara sauce and cheese.",
       recipeTags: "Breaded,Cheesy",
@@ -572,6 +608,10 @@ export default function HomeScreen() {
       recipeImage: "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_04",
       recipeCategory: "Chicken",
+            prepTime: "30 minutes",
+      servings: "3 servings",
+      calories: "1000 kcal",
+      difficulty: "Easy",
       recipeOrigin: "Japanese",
       cookingDescription: "Marinate chicken in teriyaki sauce and grill until cooked.",
       recipeTags: "Grilled,Asian",
@@ -595,6 +635,10 @@ export default function HomeScreen() {
       recipeImage: "https://images.unsplash.com/photo-1689773976415-293dd893f77e?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_05",
       recipeCategory: "Chicken",
+            prepTime: "30 minutes",
+      servings: "3 servings",
+      calories: "1000 kcal",
+      difficulty: "Easy",
       recipeOrigin: "Mexican",
       cookingDescription: "Cook chicken with bell peppers and onions, serve in tortillas.",
       recipeTags: "Mexican,Spicy",
@@ -621,6 +665,10 @@ export default function HomeScreen() {
       recipeName: "Chicken Caesar Salad",
       recipeImage: "https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_06",
+            prepTime: "30 minutes",
+      servings: "3 servings",
+      calories: "1000 kcal",
+      difficulty: "Easy",
       recipeCategory: "Chicken",
       recipeOrigin: "American",
       cookingDescription: "Grill chicken and toss with romaine lettuce, croutons, and Caesar dressing.",
@@ -653,6 +701,10 @@ export default function HomeScreen() {
       recipeImage: "https://images.unsplash.com/photo-1608039755401-742074f0548d?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_07",
       recipeCategory: "Chicken",
+            prepTime: "30 minutes",
+      servings: "3 servings",
+      calories: "1000 kcal",
+      difficulty: "Easy",
       recipeOrigin: "American",
       cookingDescription: "Deep-fry chicken wings and toss in buffalo sauce.",
       recipeTags: "Spicy,Fried",
@@ -676,6 +728,10 @@ export default function HomeScreen() {
       recipeImage: "https://images.unsplash.com/photo-1617651523904-8768096faf40?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_08",
       recipeCategory: "Chicken",
+            prepTime: "30 minutes",
+      servings: "3 servings",
+      calories: "1000 kcal",
+      difficulty: "Easy",
       recipeOrigin: "American",
       cookingDescription: "Cook chicken with rice and seasonings in a single pot.",
       recipeTags: "Comfort Food,One-Pot",
@@ -729,11 +785,16 @@ export default function HomeScreen() {
         </View>
 
         <View testID="categoryList">
+          <Categories
+                        categories={categories}
+                        activeCategory={activeCategory}
+                        handleChangeCategory={handleChangeCategory}
+                      />
        
         </View>
 
         <View testID="foodList">
-
+<Recipe recipes={filteredfoods} categories={categories} />
           </View>
       </ScrollView>
     </View>

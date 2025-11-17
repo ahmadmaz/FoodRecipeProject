@@ -4,7 +4,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import {widthPercentageToDP as wp,heightPercentageToDP as hp,} from "react-native-responsive-screen";
 
 export default function RecipesFormScreen({ route, navigation }) {
-  const { recipeToEdit, recipeIndex, onrecipeEdited } = route.params || {};
+  const { recipeToEdit, recipeIndex, onRecipeEdited } = route.params || {};
   const [title, setTitle] = useState(recipeToEdit ? recipeToEdit.title : "");
   const [image, setImage] = useState(recipeToEdit ? recipeToEdit.image : "");
   const [description, setDescription] = useState(
@@ -12,7 +12,28 @@ export default function RecipesFormScreen({ route, navigation }) {
   );
 
   const saverecipe = async () => {
- 
+ const newRecipe = { title, image, description };
+    try {
+      const existingRecipe = await AsyncStorage.getItem("customRecipes");
+      const recipes = existingRecipe ? JSON.parse(existingRecipe) : [];
+
+      // If editing an recipe, update it; otherwise, add a new one
+      if (recipeToEdit !== undefined) {
+        recipes[recipeIndex] = newRecipe;
+        await AsyncStorage.setItem("customRecipes", JSON.stringify(recipes));
+        if (onRecipeEdited) onRecipeEdited(); // Notify the edit
+      } else {
+        recipes.push(newRecipe); // Add new recipe
+        await AsyncStorage.setItem("customRecipes", JSON.stringify(recipes));
+         if (route.params?.onRecipeEdited) {
+      route.params.onRecipeEdited();
+    }
+      }
+
+      navigation.goBack(); // Return to the previous screen
+    } catch (error) {
+      console.error("Error saving the recipe:", error);
+    }
   };
 
   return (
@@ -67,14 +88,15 @@ const styles = StyleSheet.create({
     margin: wp(2),
   },
   imagePlaceholder: {
-    height: hp(20),
+    height: hp(25),
     justifyContent: "center",
     alignItems: "center",
-    marginVertical: hp(1),
+    marginVertical: hp(2),
     borderWidth: 1,
     borderColor: "#ddd",
-    textAlign: "center",
-    padding: wp(2),
+    borderRadius: 5,
+   // textAlign: "center",
+   // padding: wp(2),
   },
   saveButton: {
     backgroundColor: "#4F75FF",

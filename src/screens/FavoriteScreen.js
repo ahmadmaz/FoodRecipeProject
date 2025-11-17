@@ -73,6 +73,27 @@ export default function FavoriteScreen() {
       >
         <Text style={{ color: "#fff" }}>Go back</Text>
       </TouchableOpacity>
+      <FlatList
+              data={favoriteRecipesList}
+              contentContainerStyle={styles.listContentContainer}
+              keyExtractor={(item) => item.recipeId} // Update the key according to your recipe data
+              renderItem={({ item }) => (
+                <TouchableOpacity
+                  style={styles.cardContainer}
+                  onPress={() => navigation.navigate("RecipeDetail", item)} // Navigate to the recipe detail screen
+                >
+                  <Image
+                    source={{ uri: item.recipeImage }} // Assuming your recipes have a thumbnail field
+                    style={styles.recipeImage}
+                  />
+                  <Text style={styles.recipeName}>
+                    {item.recipeName.length > 20
+                      ? `${item.recipeName.slice(0, 20)}...`
+                      : item.recipeName}
+                  </Text>
+                </TouchableOpacity>
+              )}
+            />
     
     </>
   );
